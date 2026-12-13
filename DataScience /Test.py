@@ -1,6 +1,6 @@
 
 import pandas as pd
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import StandardScaler, MinMaxScaler
 
 data = {
     'Product': ['Apple','Banana','Orange','Grape','Mango'],
@@ -13,11 +13,16 @@ data = {
 df = pd.DataFrame(data)
 print("Original Dataset:\n", df)
 
-# Feature Scaling
 cols = ['sales','cost','profit']
-df[cols] = StandardScaler().fit_transform(df[cols])
-print("\nAfter Scaling:\n", df)
 
-# Feature Dummification
+# Standardization
+df[cols] = StandardScaler().fit_transform(df[cols])
+print("\nStandardization:\n", df)
+
+# Normalization
+df[cols] = MinMaxScaler().fit_transform(df[cols])
+print("\nNormalization:\n", df)
+
+# Dummification
 df_dummy = pd.get_dummies(df, columns=['Product','Category'])
-print("\nAfter Dummification:\n", df_dummy)
+print("\nDummification:\n", df_dummy)
