@@ -9,3 +9,6 @@ def convert():
     return jsonify({"INR": inr, "USD": inr * 0.012})
 
 app.run()
+
+
+#http://127.0.0.1:5000/convert?inr=1000
