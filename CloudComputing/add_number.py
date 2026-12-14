@@ -11,3 +11,5 @@ def add_nums():
     return jsonify({"result": result})
 
 app.run()
+
+#http://127.0.0.1:5000/add?num1=5&num2=10
