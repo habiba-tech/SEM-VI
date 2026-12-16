@@ -70,3 +70,13 @@ print(df)
 
 df.loc[(df['Age']< 20) & (df['SibSp'] == 0)]
 df.loc[df['Sex'].str.contains("fe")]
+
+
+#sorting 
+list =[4,10,1,7,5,8,12]
+sorted(list)
+
+sorted(list, reverse=Ture)
+
+Tuple =((4,5),(10,12),(9,7))
+sorted(Tuple)
