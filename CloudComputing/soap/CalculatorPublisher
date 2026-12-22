@@ -1,0 +1,13 @@
+package soap;
+
+//import sun.rmi.transport.Endpoint;
+
+import javax.xml.ws.Endpoint;
+
+public class CalculatorPublisher {
+    public static void main(String[] args) {
+//        Publishing the service at a specific URL
+        Endpoint.publish("http://localhost:8080/calculator", new CalculatorServiceImp1());
+        System.out.println("Service is running at http://localhost:8080/calculator");
+    }
+}
